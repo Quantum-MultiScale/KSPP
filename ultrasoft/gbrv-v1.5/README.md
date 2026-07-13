@@ -18,11 +18,12 @@ all-electron WIEN2k calculations.
 ```
 gbrv-v1.5/
   <XC>/
-    <format>/
-      <element>_<xc>_v<ver>.uspp.F.UPF
+    standard/
+      <format>/
+        <element>_<xc>_v<ver>.uspp.F.UPF
 ```
 
-Example: `PBE/upf/si_pbe_v1.uspp.F.UPF`
+Example: `PBE/standard/upf/al_pbe_v1.uspp.F.UPF`
 
 ### Format guide
 

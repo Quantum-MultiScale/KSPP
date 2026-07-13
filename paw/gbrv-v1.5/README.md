@@ -16,11 +16,12 @@ and provided in native PAW and XML formats.
 ```
 gbrv-v1.5/
   <XC>/
-    <format>/
-      <element>_<xc>_v<ver>_abinit.paw[.xml]
+    standard/
+      <format>/
+        <element>_<xc>_v<ver>_abinit.paw[.xml]
 ```
 
-Example: `PBE/xml/si_pbe_v1_abinit.paw.xml`
+Example: `PBE/standard/xml/si_pbe_v1_abinit.paw.xml`
 
 ### Format guide
 

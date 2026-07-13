@@ -20,6 +20,8 @@ Within each table, paths follow:
 
 Example (Quantum ESPRESSO, PBE, standard): `norm-conserving/nc-sr-04/PBE/standard/upf/Si.upf`
 
+GBRV ultrasoft example: `ultrasoft/gbrv-v1.5/PBE/standard/upf/al_pbe_v1.uspp.F.UPF`
+
 ---
 
 ## Pseudopotential folders
