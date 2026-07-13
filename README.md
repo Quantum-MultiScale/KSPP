@@ -1,4 +1,4 @@
-# KSPP — Known-Source Pseudopotential Package
+# KSPP — Kohn-Sham Pseudopotential Package
 
 Pseudopotentials for KS-DFT. Curated collection of tested pseudopotentials and PAW datasets from [PseudoDojo](https://www.pseudo-dojo.org/) and the [GBRV library](https://www.physics.rutgers.edu/gbrv/), organized by pseudopotential family, table, exchange–correlation functional, accuracy level, and file format.
 
